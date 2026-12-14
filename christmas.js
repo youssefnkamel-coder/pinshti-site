@@ -52,7 +52,7 @@
   if (top && !closed) {
     var bar = document.createElement('div');
     bar.className = 'xm-bar';
-    bar.innerHTML = '🎄 عيد ميلاد مجيد وكل سنة وانتم طيبين ✨ <b>بي نشتي</b> بتتمنالكم سنة جديدة مليانة نجاح 🎁' +
+    bar.innerHTML = '🎄 <b>بي نشتي</b> بتتمنالكم سنة جديدة مليانة نجاح 🎁' +
       '<button type="button" aria-label="إغلاق التهنئة">×</button>';
     bar.querySelector('button').addEventListener('click', function () {
       bar.remove();
